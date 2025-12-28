@@ -1,0 +1,121 @@
+/* All html*/
+header > img {
+    display: block;
+    margin: auto;
+    width: 150px;
+    height: 150px;
+    border: 5px solid violet;
+}
+html {
+    min-height: 100%;
+    background: linear-gradient(pink, lightskyblue);
+    background-repeat: no-repeat;
+}
+header > h1 {
+    text-decoration: underline solid 2px indigo;
+    font-style: oblique;
+    text-align: center;
+    font-size: 100px;
+}
+footer {
+    text-align: center;
+    font: size 18px;
+    background-color: white;
+}
+
+/*index.html*/
+.button-link {
+    display: inline-block;
+    padding: 15px 32px; /*Space inside the button */
+    text-align: center;
+    text-decoration: none; /*removes default underline */
+    cursor: pointer; /*Change mouse cursor to a hand when hovered */
+    color: black;
+    margin: 4px 2px;/*space around button*/
+    background-color: white;
+    border: solid 2px violet;
+    border-radius: 10px; /*Rounded corners*/
+    font-size: 28px;
+    transition: background-color 0.3s;
+    transition-duration: 0.4s;
+}
+/*hover effect*/
+.button-link:hover {
+    background-color: violet;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.7);
+}
+main > h2 {
+    text-align: center;
+    font: 35px Arial, Helvetica, sans-serif;
+}
+/*schedule*/
+.index-list {
+    text-align: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+/* Individual schedule items */
+.index-list > li {
+    padding: 3px 0;
+    font-size: 19px;
+}
+#schedule {
+    text-align: center;
+    text-decoration: underline solid 2px indigo;
+    font-size: 25px;
+}
+/*Menu.html*/
+div > h3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.category {
+    background-color: #fff; /* White background for the menu */
+    border: 5px dashed violet; /* Border to define the menu box */
+    padding: 20px; /* Adds space inside the box */
+    max-width: 300px; /* Limit the width to make it a square or small box */
+    margin: 10px auto; /* Centers it with space around */
+    text-align: center;
+}
+.menu, .menu2 {
+    list-style-type: none;  /* Remove default bullet points */
+    padding: 0;  /* Remove padding inside the list */
+    margin: 0;   /* Remove margin around the list */
+}
+/* Individual menu items */
+.menu > li {
+    padding: 5px 0; /* Add space between list items */
+    font-size: 18px; /* Adjust font size */
+}
+
+/*reserve.html*/
+main > form {
+    text-align: center;
+}
+main > form > label {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+}
+.submit-button {
+    display: inline-block;
+    padding: 8px 20px; /*Space inside the button */
+    text-align: center;
+    text-decoration: none; /*removes default underline */
+    cursor: pointer; /*Change mouse cursor to a hand when hovered */
+    color: black;
+    margin: 4px 4px;/*space around button*/
+    background-color: white;
+    border: solid 2px violet;
+    border-radius: 10px; /*Rounded corners*/
+    font-size: 18px;
+    transition: background-color 0.3s;
+    transition-duration: 0.4s;
+}
+.submit-button:hover {
+    background-color: violet;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.7);
+}
+
+
