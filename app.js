@@ -1,3 +1,6 @@
+
+const jsConfetti = new JSConfetti();
+
 //  -- Reservation logic --
 const dateInput = document.getElementById('day');
 const reservationForm = document.getElementById('reservationForm');
@@ -41,6 +44,13 @@ reservationForm.addEventListener('submit', function(event) {
 
     const formattedReservationDate = resDate.toLocaleString();
     showMessage(`Thank you, ${firstName}! Your reservation is confirmed for ${formattedReservationDate}.`, 'green');
+
+    jsConfetti.addConfetti({
+        confettiColors: ['hsla(310, 80%, 83%, 1.00)', 'rgba(43, 64, 253, 1)', '#ff9', 'rgba(255, 51, 51, 1)'],
+        confettiCount: 100,
+        confettiRadius: 6,
+    });
+
     reservationForm.reset();
 });
 
@@ -48,3 +58,27 @@ reservationForm.addEventListener('submit', function(event) {
 function showMessage(text, color) {
     reservationMessage.innerHTML = `<p style="color: ${color}; background-color: white; padding: 10px; margin: 0 auto; font-family: Arial, sans-serif; max-width: 300px; border: 1px solid ${color};">${text}</p>`;
 }
+
+
+//newsletter stuff
+const newsletterMessage = document.getElementById('newsletterMessage');
+const newsletterForm = document.getElementById('newsletterEmail');
+
+newsletterForm.addEventListener('submit', function(event) {
+    event.preventDefault();
+    
+    const emailValue = document.getElementById('email').value;
+
+    if(emailValue) {
+        output('Thank you for joining our newsletter!');
+        newsLetterForm.reset();
+    }
+
+});
+
+function output(text) {
+    newsletterMessage.innerHTML = `<p style="border: 1px solid black; color: black; font-family: Arial, sans-serif;">${text}</p>`;
+}
+
+
+

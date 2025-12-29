@@ -12,6 +12,7 @@
     <header>
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFsyTwxMZEsEquE6rlDOGqLVHR7usrFu3jeQ&s" alt="Steaming Cup of Coffee" />
             <h1>Little Cafe</h1>
+                <h4>Life is too short to drink bad coffee</h4>
     </header>
     <main>
         <div>
@@ -24,7 +25,6 @@
                 <li>Friday 6:00am - 3:00pm</li>
                 <li>Saturday 8:00am - 3:00pm</li>
                 <li>Sunday 8:00am - 3:00pm</li>
-                <li>Closed on Holidays</li>
               </ul>
         </div>
         <h2><a href="reserve.html" class="button-link">Reserve</a></h2>
@@ -32,12 +32,36 @@
         
     </main>
     <footer><!--Contact info-->
-        <p>
-            Connect with us on <br>
-            <a href="">TikTok</a>
-            <a href="">Instagram</a>
-            <a href="">Facebook</a>
-        </p>
+        <div class="footer-container">
+            <div class="footer-left">
+                Connect with us on: <br>
+                <ul class="list">
+                    <li><a href="">TikTok</a></li>
+                    <li><a href="">Instagram</a></li>
+                    <li><a href="">Facebook</a></li>
+                </ul>
+            </div>
+            <div class="footer-middle">
+                <address>
+                    Contact us: <br>
+                        <a href="tel:">(XXX) XXX-XXXX </a> <br>
+                        <a href="mailto:">cafe@example.com</a> <br> 
+                </address>
+            </div>
+            
+            <div class="footer-right">
+                <form id="newsletterEmail">
+                    Subscribe to our newsletter! <br>
+                    <label for="email">Enter your email:</label> <br>
+                    <input type="email" id="email" name="email" required>
+                    <div id="newsletterMessage"></div><!--js-->
+                    <input type="submit" value="Join Now" class="nButton">
+                </form>
+            </div>
+            
+        </div>
+        Copyright Statement
     </footer>
+    <script src="app.js"></script>
 </body>
 </html>
