@@ -33,6 +33,7 @@ footer {
 .footer-left {
     text-align: left;
 }
+
 .list {
     list-style-type: none; 
     padding: 9px;
@@ -43,7 +44,6 @@ footer {
 }
 .footer-right {
     text-align: left;
-
 }
 
 
@@ -56,7 +56,6 @@ footer {
     color:black;
     background-color: lightgray;
     font-size: 15px;
-
 }
 
 h4 {
@@ -66,12 +65,12 @@ h4 {
 }
 .button-link {
     display: inline-block;
-    padding: 15px 32px; /*Space inside the button */
+    padding: 15px 32px;
     text-align: center;
     text-decoration: none; /*removes default underline */
     cursor: pointer; /*Change mouse cursor to a hand when hovered */
     color: black;
-    margin: 4px 2px;/*space around button*/
+    margin: 4px 2px;
     background-color: white;
     border: solid 2px violet;
     border-radius: 10px; /*Rounded corners*/
@@ -111,22 +110,22 @@ div > h3 {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 .category {
-    background-color: #fff; /* White background for the menu */
-    border: 5px dashed violet; /* Border to define the menu box */
-    padding: 20px; /* Adds space inside the box */
-    max-width: 300px; /* Limit the width to make it a square or small box */
-    margin: 10px auto; /* Centers it with space around */
+    background-color: #fff;
+    border: 5px dashed violet;
+    padding: 20px;
+    max-width: 300px;
+    margin: 10px auto;
     text-align: center;
 }
 .menu, .list2 {
-    list-style-type: none;  /* Remove default bullet points */
-    padding: 0;  /* Remove padding inside the list */
-    margin: 0;   /* Remove margin around the list */
+    list-style-type: none;/* Remove default bullet points */
+    padding: 0;
+    margin: 0;
 }
 /* Individual menu items */
 .menu > li {
-    padding: 5px 0; /* Add space between list items */
-    font-size: 18px; /* Adjust font size */
+    padding: 5px 0;
+    font-size: 18px;
 }
 
 /*reserve.html*/
@@ -141,12 +140,12 @@ main > form > label {
 }
 .submit-button {
     display: inline-block;
-    padding: 8px 20px; /*Space inside the button */
+    padding: 8px 20px;
     text-align: center;
     text-decoration: none; /*removes default underline */
     cursor: pointer; /*Change mouse cursor to a hand when hovered */
     color: black;
-    margin: 4px 4px;/*space around button*/
+    margin: 4px 4px;
     background-color: white;
     border: solid 2px violet;
     border-radius: 10px; /*Rounded corners*/
